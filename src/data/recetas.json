@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "nombre": "Tortilla de patatas clásica",
+    "imagen": "https://picsum.photos/seed/receta1/600/400",
+    "categoria": "Principales",
+    "tiempo": 30,
+    "dificultad": "Fácil",
+    "racionesBase": 4,
+    "ingredientes": [
+      { "nombre": "Patatas", "cantidad": 600, "unidad": "g" },
+      { "nombre": "Huevos", "cantidad": 6, "unidad": "ud" },
+      { "nombre": "Cebolla", "cantidad": 1, "unidad": "ud" },
+      { "nombre": "Aceite de oliva", "cantidad": 150, "unidad": "ml" },
+      { "nombre": "Sal", "cantidad": 1, "unidad": "pizca" }
+    ],
+    "pasos": [
+      "Pela y corta las patatas y la cebolla en juliana.",
+      "Pocha en abundante aceite a fuego medio hasta que estén tiernas.",
+      "Bate los huevos con sal y mezcla con las patatas escurridas.",
+      "Cuaja la tortilla en la sartén por ambos lados."
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Paella valenciana",
+    "imagen": "https://picsum.photos/seed/receta2/600/400",
+    "categoria": "Principales",
+    "tiempo": 50,
+    "dificultad": "Media",
+    "racionesBase": 4,
+    "ingredientes": [
+      { "nombre": "Arroz bomba", "cantidad": 400, "unidad": "g" },
+      { "nombre": "Pollo", "cantidad": 500, "unidad": "g" },
+      { "nombre": "Judía verde", "cantidad": 150, "unidad": "g" },
+      { "nombre": "Garrofón", "cantidad": 100, "unidad": "g" },
+      { "nombre": "Caldo de pollo", "cantidad": 1200, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Sofríe el pollo y las verduras en la paellera.",
+      "Añade el tomate rallado y el pimentón.",
+      "Incorpora el arroz y el caldo caliente.",
+      "Cocina 18 minutos y deja reposar."
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Gazpacho andaluz",
+    "imagen": "https://picsum.photos/seed/receta3/600/400",
+    "categoria": "Entrantes",
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "racionesBase": 4,
+    "ingredientes": [
+      { "nombre": "Tomates maduros", "cantidad": 800, "unidad": "g" },
+      { "nombre": "Pepino", "cantidad": 1, "unidad": "ud" },
+      { "nombre": "Pimiento verde", "cantidad": 1, "unidad": "ud" },
+      { "nombre": "Ajo", "cantidad": 1, "unidad": "diente" },
+      { "nombre": "Aceite de oliva virgen", "cantidad": 50, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Lava y trocea todas las verduras.",
+      "Tritura con el ajo, el aceite, el vinagre y la sal.",
+      "Pasa por un colador y enfría al menos 2 horas."
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Croquetas de jamón",
+    "imagen": "https://picsum.photos/seed/receta4/600/400",
+    "categoria": "Entrantes",
+    "tiempo": 60,
+    "dificultad": "Media",
+    "racionesBase": 6,
+    "ingredientes": [
+      { "nombre": "Harina", "cantidad": 120, "unidad": "g" },
+      { "nombre": "Mantequilla", "cantidad": 120, "unidad": "g" },
+      { "nombre": "Leche", "cantidad": 800, "unidad": "ml" },
+      { "nombre": "Jamón serrano", "cantidad": 150, "unidad": "g" }
+    ],
+    "pasos": [
+      "Prepara una bechamel con la mantequilla, harina y leche.",
+      "Añade el jamón picado y deja enfriar la masa.",
+      "Forma las croquetas, rebózalas en huevo y pan rallado.",
+      "Fríe hasta que estén doradas."
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Tiramisú casero",
+    "imagen": "https://picsum.photos/seed/receta5/600/400",
+    "categoria": "Postres",
+    "tiempo": 25,
+    "dificultad": "Media",
+    "racionesBase": 6,
+    "ingredientes": [
+      { "nombre": "Queso mascarpone", "cantidad": 500, "unidad": "g" },
+      { "nombre": "Bizcochos de soletilla", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Café espresso", "cantidad": 300, "unidad": "ml" },
+      { "nombre": "Huevos", "cantidad": 4, "unidad": "ud" },
+      { "nombre": "Azúcar", "cantidad": 100, "unidad": "g" }
+    ],
+    "pasos": [
+      "Monta las yemas con el azúcar e incorpora el mascarpone.",
+      "Monta las claras a punto de nieve e intégralas con cuidado.",
+      "Alterna capas de bizcocho mojado en café y crema.",
+      "Refrigera al menos 4 horas y espolvorea cacao."
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Tarta de queso al horno",
+    "imagen": "https://picsum.photos/seed/receta6/600/400",
+    "categoria": "Postres",
+    "tiempo": 70,
+    "dificultad": "Media",
+    "racionesBase": 8,
+    "ingredientes": [
+      { "nombre": "Queso crema", "cantidad": 600, "unidad": "g" },
+      { "nombre": "Nata líquida", "cantidad": 400, "unidad": "ml" },
+      { "nombre": "Huevos", "cantidad": 5, "unidad": "ud" },
+      { "nombre": "Azúcar", "cantidad": 150, "unidad": "g" }
+    ],
+    "pasos": [
+      "Bate todos los ingredientes hasta obtener una crema lisa.",
+      "Vierte en un molde forrado con papel de horno.",
+      "Hornea a 200 °C durante 40 minutos.",
+      "Deja enfriar y reposar en frío."
+    ]
+  },
+  {
+    "id": 7,
+    "nombre": "Tostada de aguacate y huevo",
+    "imagen": "https://picsum.photos/seed/receta7/600/400",
+    "categoria": "Desayunos",
+    "tiempo": 10,
+    "dificultad": "Fácil",
+    "racionesBase": 2,
+    "ingredientes": [
+      { "nombre": "Pan integral", "cantidad": 2, "unidad": "rebanadas" },
+      { "nombre": "Aguacate", "cantidad": 1, "unidad": "ud" },
+      { "nombre": "Huevos", "cantidad": 2, "unidad": "ud" },
+      { "nombre": "Sésamo", "cantidad": 1, "unidad": "cda" }
+    ],
+    "pasos": [
+      "Tuesta el pan hasta que quede crujiente.",
+      "Chafa el aguacate con sal, limón y pimienta.",
+      "Cocina los huevos a la plancha o poché y colócalos encima.",
+      "Espolvorea sésamo."
+    ]
+  },
+  {
+    "id": 8,
+    "nombre": "Bizcocho de limón",
+    "imagen": "https://picsum.photos/seed/receta8/600/400",
+    "categoria": "Desayunos",
+    "tiempo": 55,
+    "dificultad": "Fácil",
+    "racionesBase": 8,
+    "ingredientes": [
+      { "nombre": "Harina de repostería", "cantidad": 250, "unidad": "g" },
+      { "nombre": "Azúcar", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Huevos", "cantidad": 4, "unidad": "ud" },
+      { "nombre": "Yogur natural", "cantidad": 1, "unidad": "ud" },
+      { "nombre": "Limones", "cantidad": 2, "unidad": "ud" }
+    ],
+    "pasos": [
+      "Bate los huevos con el azúcar hasta blanquear.",
+      "Añade el yogur, el aceite, la ralladura y el zumo de limón.",
+      "Incorpora la harina y el impulsor tamizados.",
+      "Hornea a 180 °C durante 35-40 minutos."
+    ]
+  },
+  {
+    "id": 9,
+    "nombre": "Ensalada César",
+    "imagen": "https://picsum.photos/seed/receta9/600/400",
+    "categoria": "Entrantes",
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "racionesBase": 2,
+    "ingredientes": [
+      { "nombre": "Lechuga romana", "cantidad": 1, "unidad": "ud" },
+      { "nombre": "Pechuga de pollo", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Queso parmesano", "cantidad": 40, "unidad": "g" },
+      { "nombre": "Pan", "cantidad": 2, "unidad": "rebanadas" }
+    ],
+    "pasos": [
+      "Haz tiras de pollo a la plancha y tuesta el pan en dados.",
+      "Lava y trocea la lechuga.",
+      "Mezcla con la salsa César y corona con parmesano."
+    ]
+  },
+  {
+    "id": 10,
+    "nombre": "Lasaña de carne",
+    "imagen": "https://picsum.photos/seed/receta10/600/400",
+    "categoria": "Principales",
+    "tiempo": 75,
+    "dificultad": "Difícil",
+    "racionesBase": 6,
+    "ingredientes": [
+      { "nombre": "Láminas de lasaña", "cantidad": 12, "unidad": "ud" },
+      { "nombre": "Carne picada", "cantidad": 500, "unidad": "g" },
+      { "nombre": "Tomate triturado", "cantidad": 700, "unidad": "g" },
+      { "nombre": "Queso rallado", "cantidad": 150, "unidad": "g" },
+      { "nombre": "Leche", "cantidad": 500, "unidad": "ml" }
+    ],
+    "pasos": [
+      "Prepara la boloñesa sofriendo la carne con el tomate.",
+      "Elabora una bechamel ligera.",
+      "Monta capas alternando pasta, carne, bechamel y queso.",
+      "Gratina a 200 °C durante 20 minutos."
+    ]
+  },
+  {
+    "id": 11,
+    "nombre": "Mousse de chocolate",
+    "imagen": "https://picsum.photos/seed/receta11/600/400",
+    "categoria": "Postres",
+    "tiempo": 20,
+    "dificultad": "Media",
+    "racionesBase": 4,
+    "ingredientes": [
+      { "nombre": "Chocolate negro 70%", "cantidad": 200, "unidad": "g" },
+      { "nombre": "Nata para montar", "cantidad": 300, "unidad": "ml" },
+      { "nombre": "Huevos", "cantidad": 3, "unidad": "ud" },
+      { "nombre": "Azúcar", "cantidad": 40, "unidad": "g" }
+    ],
+    "pasos": [
+      "Derrite el chocolate al baño maría.",
+      "Separa yemas y claras; mezcla las yemas con el chocolate.",
+      "Monta la nata y las claras, e intégralas con movimientos envolventes.",
+      "Sirve bien frío."
+    ]
+  },
+  {
+    "id": 12,
+    "nombre": "Sopa de picadillo",
+    "imagen": "https://picsum.photos/seed/receta12/600/400",
+    "categoria": "Principales",
+    "tiempo": 45,
+    "dificultad": "Fácil",
+    "racionesBase": 4,
+    "ingredientes": [
+      { "nombre": "Caldo de pollo", "cantidad": 1500, "unidad": "ml" },
+      { "nombre": "Fideos finos", "cantidad": 80, "unidad": "g" },
+      { "nombre": "Jamón serrano", "cantidad": 80, "unidad": "g" },
+      { "nombre": "Huevo duro", "cantidad": 2, "unidad": "ud" }
+    ],
+    "pasos": [
+      "Cuece los fideos en el caldo caliente durante 4 minutos.",
+      "Pica finamente el jamón y el huevo duro.",
+      "Sirve la sopa con el picadillo por encima."
+    ]
+  }
+]
