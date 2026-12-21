@@ -2,7 +2,7 @@
   {
     "id": 1,
     "nombre": "Tortilla de patatas clásica",
-    "imagen": "https://picsum.photos/seed/receta1/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsAqemT84IN3MPwuzh4KSUo1ZOP9TJhruy8Yt-XG61Yg&s=10",
     "categoria": "Principales",
     "tiempo": 30,
     "dificultad": "Fácil",
@@ -24,7 +24,7 @@
   {
     "id": 2,
     "nombre": "Paella valenciana",
-    "imagen": "https://picsum.photos/seed/receta2/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSARP47sxb3lqXU6kN1uA5WN6jaeYUACysGfU0SmMecgA&s=10",
     "categoria": "Principales",
     "tiempo": 50,
     "dificultad": "Media",
@@ -46,7 +46,7 @@
   {
     "id": 3,
     "nombre": "Gazpacho andaluz",
-    "imagen": "https://picsum.photos/seed/receta3/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT03xls-RG8ztnDqoL_wN4fJ802KjqTs6P4WqgNENTBAA&s=10",
     "categoria": "Entrantes",
     "tiempo": 15,
     "dificultad": "Fácil",
@@ -67,7 +67,7 @@
   {
     "id": 4,
     "nombre": "Croquetas de jamón",
-    "imagen": "https://picsum.photos/seed/receta4/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcJOC2hXZXNWsjI1ZYyzW-rO7D1lcdc0w4HRlrzpWt2w&s=10",
     "categoria": "Entrantes",
     "tiempo": 60,
     "dificultad": "Media",
@@ -88,7 +88,7 @@
   {
     "id": 5,
     "nombre": "Tiramisú casero",
-    "imagen": "https://picsum.photos/seed/receta5/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTptD5QM7juJKAgnivby2J6KVWI5-yR-1H9UYI7D1eSkQ&s=10",
     "categoria": "Postres",
     "tiempo": 25,
     "dificultad": "Media",
@@ -110,7 +110,7 @@
   {
     "id": 6,
     "nombre": "Tarta de queso al horno",
-    "imagen": "https://picsum.photos/seed/receta6/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhGFQwN-c9h1RbTWh2T2AOcPvpZ7PTzKoacmAFbD8osw&s=10",
     "categoria": "Postres",
     "tiempo": 70,
     "dificultad": "Media",
@@ -131,7 +131,7 @@
   {
     "id": 7,
     "nombre": "Tostada de aguacate y huevo",
-    "imagen": "https://picsum.photos/seed/receta7/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRBv4V13KyJcJTCXD3kcONSSoTIpnLRd_iRRQsPCYerg&s=10",
     "categoria": "Desayunos",
     "tiempo": 10,
     "dificultad": "Fácil",
@@ -152,7 +152,7 @@
   {
     "id": 8,
     "nombre": "Bizcocho de limón",
-    "imagen": "https://picsum.photos/seed/receta8/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7FoXni1QSkSrbdoxAf5pmiAvO3ekoM0SjgE9kPgvQqw&s=10",
     "categoria": "Desayunos",
     "tiempo": 55,
     "dificultad": "Fácil",
@@ -174,7 +174,7 @@
   {
     "id": 9,
     "nombre": "Ensalada César",
-    "imagen": "https://picsum.photos/seed/receta9/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHf52P9HPtm_6vsvrPGmOMo2aImjcxgQ8sEJyJ0HB2qA&s=10",
     "categoria": "Entrantes",
     "tiempo": 20,
     "dificultad": "Fácil",
@@ -194,7 +194,7 @@
   {
     "id": 10,
     "nombre": "Lasaña de carne",
-    "imagen": "https://picsum.photos/seed/receta10/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlMml6pJUcDnE9sD5Y7bjwnz7Nwj5dEDapsFdHcbovhQ&s=10",
     "categoria": "Principales",
     "tiempo": 75,
     "dificultad": "Difícil",
@@ -216,7 +216,7 @@
   {
     "id": 11,
     "nombre": "Mousse de chocolate",
-    "imagen": "https://picsum.photos/seed/receta11/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2X4qfL42qQHlnIgj0YEsYxIDYF5AnoWMNgwczB-Ta0w&s=10",
     "categoria": "Postres",
     "tiempo": 20,
     "dificultad": "Media",
@@ -237,7 +237,7 @@
   {
     "id": 12,
     "nombre": "Sopa de picadillo",
-    "imagen": "https://picsum.photos/seed/receta12/600/400",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCRIiQr2-hKhXslU-QOgta6hv5V-K7hq35hXy0DMgHA&s=10",
     "categoria": "Principales",
     "tiempo": 45,
     "dificultad": "Fácil",
